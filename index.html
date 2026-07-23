@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Notes Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>📝 Smart Notes Manager</h1>
+        <p>Organize your notes easily</p>
+    </header>
+
+    <!-- Search -->
+    <section class="search-section">
+        <input type="text" id="searchInput" placeholder="Search notes...">
+    </section>
+
+    <!-- Add Note Form -->
+    <section class="form-section">
+
+        <h2>Add New Note</h2>
+
+        <input type="text" id="title" placeholder="Enter Note Title">
+
+        <select id="category">
+            <option value="Study">Study</option>
+            <option value="Personal">Personal</option>
+            <option value="Work">Work</option>
+            <option value="Others">Others</option>
+        </select>
+
+        <textarea id="description" placeholder="Write your note here..."></textarea>
+
+        <button id="addBtn">Add Note</button>
+
+    </section>
+
+    <!-- Notes -->
+    <section>
+
+        <h2 class="notes-heading">My Notes</h2>
+
+        <div id="notesContainer">
+
+            <!-- Notes will appear here -->
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 Smart Notes Manager | Developed by Dasari Saikiran</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
